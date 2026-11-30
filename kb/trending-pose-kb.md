@@ -2064,4 +2064,4 @@
 - **结论**：本轮无新增套路，未强行编造；知识库经 63 轮累计约 304 条后四平台主流招式高度覆盖，符合趋于完备预期（继 11-28、11-29 后又一「0 新增」日；此前 11-25/26/27 曾连续三日有新增）。
 - **推荐优先整合进主指南的有**：本轮无新增，无新推荐；此前各轮累计约 60+ 条 ⭐ 仍建议主指南维护者一并整合进 `references/posing-guide.md` 第四节。
 - **备注**：仍只更新「待学习」区与日志，未改主指南 posing-guide.md。
-- **推送状态**：待提交推送（提交与推送结果见下方回填）。
+- **推送状态**：本地提交成功（commit `d951913`，1 文件 / +30 行含 11-30 待学习区与日志）；`git push` 两次失败（首次 `Recv failure: Connection was reset`，重试 `Failed to connect to github.com:443 after 21075 ms`），系沙箱→GitHub 网络重置/阻断，非远程未配置（远程 `origin` 为 `github.com/robertyang45/photo-pose-coach-data.git`、令牌已配、此前多轮推送成功）。本地写入完整保留，工作区 `## main...origin/main [ahead 1]`；作者可网络恢复后于数据仓库目录手动 `git push` 同步本轮提交。使用 `GIT_HTTP_LOW_SPEED_LIMIT/TIME` 低速超时。
