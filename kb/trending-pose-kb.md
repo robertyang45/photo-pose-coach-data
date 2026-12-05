@@ -2198,4 +2198,4 @@
 - **结论**：本轮无新增套路，未强行编造；知识库经 67 轮累计约 322 条后四平台主流招式高度覆盖，符合趋于完备预期（继 11-28/29/30、12-01 后又一「0 新增」日；12-03、12-04 曾连续两日有新增）。
 - **推荐优先整合进主指南的有**：本轮无 ⭐ 新增。此前累计约 60+ 条 ⭐（含 12-03 的 7 条、12-04 的 5 条）仍建议主指南维护者整合进 `references/posing-guide.md` 第四节，新增「草坪松弛感」「拽姐街拍定型」「街拍动态参数」「低成本镜面道具」等子项。
 - **备注**：仍只更新「待学习」区与日志，未改主指南 posing-guide.md。知识库路径固定为数据仓库 `Claw/pose-coach-data/kb/trending-pose-kb.md`，未写入技能包内的只读静态副本。
-- **推送状态**：待提交推送回填。
+- **推送状态**：本地提交成功（commit `916e42b`，1 文件 / +30 行含 12-05 待学习区与日志）。`git push` 前两次在沙箱内因网络 `Connection timed out after 300026/300048 ms` 失败（远程 origin 为 `github.com/robertyang45/photo-pose-coach-data.git`、令牌已配，属沙箱→GitHub 网络阻断非配置缺失）；第三次在非沙箱环境加 `GIT_HTTP_LOW_SPEED_LIMIT/TIME` + `GIT_HTTP_CONNECT_TIMEOUT=20` 成功：`f6fef1b..916e42b main -> main`，远端已同步。首次推送一并同步了本轮内容提交。所有安装该 skill 的用户次日即可读到本轮（无新增）状态。
