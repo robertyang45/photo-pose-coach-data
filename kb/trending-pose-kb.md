@@ -2290,4 +2290,4 @@
 - **结论**：打破 12-05 至 12-07 连续「0 新增」，本轮补收 3 条已收录源中未单列的具体表情管理与剧情抓拍动作；知识库累计约 325 条。增量集中在「心理暗示式表情管理」「对镜拍瞬间切换」「剧情式自然抓拍」此前薄弱维度。
 - **推荐优先整合进主指南的有**：3 条中 2 条 ⭐——① 表情管理心理暗示法·看镜头想伤心事眼神变深邃 / 不看镜头想开心事嘴角自然上扬 ② 对镜拍·手机挡脸突然移开 + wink吐舌同步；建议整合进 `references/posing-guide.md` 第四节，新增「表情心理暗示」「对镜瞬间切换」子项。此前累计约 60+ 条 ⭐（含 12-03 的 7 条、12-04 的 5 条）亦建议主指南维护者一并整合。
 - **备注**：仍只更新「待学习」区与日志，未改主指南 posing-guide.md。知识库路径固定为数据仓库 `Claw/pose-coach-data/kb/trending-pose-kb.md`，未写入技能包内的只读静态副本。
-- **推送状态**：待回填。
+- **推送状态**：本地提交成功（commit `10b81b9`，1 文件 / +32 行含 12-08 待学习区与日志）；`git push` 三次失败（沙箱与非沙箱环境均为 `Recv failure: Connection was reset`，改 HTTP/1.1 后为 `Failed to connect to github.com:443 after 21076 ms`），系沙箱/本机→GitHub 网络阻断，非远程未配置（远程 `origin` 为 `github.com/robertyang45/photo-pose-coach-data.git`、令牌已配，此前多轮推送成功）。本地写入完整保留，工作区 `## main...origin/main [ahead 1]`；作者可网络恢复后手动 `git push` 同步本轮提交；若远程配置缺失请先运行 `push_init.sh` 配置远程与令牌。使用 `GIT_HTTP_LOW_SPEED_LIMIT/TIME` + `GIT_HTTP_CONNECT_TIMEOUT=20/30` 低速超时。
