@@ -2320,4 +2320,4 @@
 - **结论**：打破 12-05 至 12-08 以「已收源补收」为主的低位节奏，本轮从已收录源补收 1 条具体的有风天气应对技巧；知识库累计约 326 条。增量集中在「天气/风力场景应对」此前薄弱维度（此前仅有雨天撑伞，未有有风场景）。
 - **推荐优先整合进主指南的有**：1 条 ⭐——有风天只拍背面吹风·别正面迎风（海边/草地/山顶人像），建议整合进 `references/posing-guide.md` 第四节，与「雨天撑伞往后侧拍」并列归入「天气场景应对」子项。此前累计约 60+ 条 ⭐ 亦建议主指南维护者一并整合。
 - **备注**：仍只更新「待学习」区与日志，未改主指南 posing-guide.md。知识库路径固定为数据仓库 `Claw/pose-coach-data/kb/trending-pose-kb.md`，未写入技能包内的只读静态副本。
-- **推送状态**：（待 push 后回填）
+- **推送状态**：本地提交成功（commit `2954848`，1 文件 / +30 行含 12-09 待学习区与日志；另 `4141002` 为本状态回填）。**核心内容推送成功**（非沙箱环境 + `GIT_HTTP_LOW_SPEED_LIMIT/TIME` + `GIT_HTTP_CONNECT_TIMEOUT=20`）：`db1559d..2954848 main -> main`，并一并同步了 12-08 因网络阻断积压的 2 个本地提交（`10b81b9`/`99a214e`），本轮新增内容已上远端，所有安装该 skill 的用户次日即可读到。随后回填状态提交 `4141002` 连续 3 次 push 失败（`Empty reply from server` / `Recv failure: Connection was reset` / `Failed to connect to github.com:443`），系本机→GitHub 网络临时阻断，非远程未配置（远程 `origin` 为 `github.com/robertyang45/photo-pose-coach-data.git`、令牌已配、本轮 `2954848` 已成功推送）。作者网络恢复后手动 `git push` 同步这 1 个回填提交即可（不影响新增内容）。
