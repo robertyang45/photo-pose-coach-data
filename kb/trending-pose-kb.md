@@ -2629,4 +2629,4 @@
 - **结论**：本轮无新增套路，未强行编造；知识库累计仍约 338 条。经 81 轮四平台主流招式高度覆盖，符合趋于完备预期（近期多为 0-1 条节奏；12-03/04、12-08~12-11、12-13 二次、12-14、12-17 曾先后有新增）。
 - **推荐优先整合进主指南的有**：无（本轮 0 新增）。此前累计约 60+ 条 ⭐（含 12-17 的「眨眼微笑三连击」）仍建议主指南维护者一并整合进 `references/posing-guide.md` 第四节。
 - **备注**：仍只更新「待学习」区与日志，未改主指南 posing-guide.md。知识库路径固定为数据仓库 `Claw/pose-coach-data/kb/trending-pose-kb.md`，未写入技能包内的只读静态副本。
-- **推送状态**：待提交推送后回填。
+- **推送状态**：本地提交成功（commit `1eb0faf`，1 文件 / +30 行含 12-19 待学习区与日志）。`git push` 连续 6 次失败（`Connection was reset` / `Failed to connect to github.com:443 after ~21s` / `Empty reply from server` 交替出现，沙箱与非沙箱、默认与 HTTP/1.1 + postBuffer + 低速超时参数均试过），系本机→GitHub 网络临时阻断，非远程未配置（`origin` 为 `github.com/robertyang45/photo-pose-coach-data.git`、令牌已配、前 80 轮多次推送成功）。本地写入完整保留，工作区 `## main...origin/main [ahead 1]`；本轮 0 新增（无实质内容损失），作者需在网络恢复后手动 `git push` 同步这 1 个提交。若远程确未配置，请作者先运行 `pose-coach-data/push_init.sh` 配置 GitHub 远程与令牌。本条为推送状态回填。
