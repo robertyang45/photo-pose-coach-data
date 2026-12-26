@@ -2818,4 +2818,4 @@
 - **结论**：本轮新增 4 条具体可操作招式，增量集中在「骨架参数化/侧身 V 脸」「花季互动」「创意悬浮合成」三个此前薄弱维度，知识库累计约 352 条。
 - **推荐优先整合进主指南的有**：4 条均标 ⭐——① 肩线侧转 15–30° + 耳肩胯膝 S 形骨架 ② 花季含花/插耳互动 ③ 空中悬浮照·先练躺姿再后期合成 ④ 侧身「下巴找肩膀」显 V 脸 + 挺肩；建议主指南维护者整合进 `references/posing-guide.md` 第四节，新增「骨架参数化」「花季互动」「创意悬浮」子项。此前累计约 60+ 条 ⭐（含 12-21 秋叶创意、12-22 男生氛围感/邪修玩法）仍建议一并整合。
 - **备注**：仍只更新「待学习」区与日志，未改主指南 posing-guide.md。知识库路径固定为数据仓库 `Claw/pose-coach-data/kb/trending-pose-kb.md`，未写入技能包内的只读静态副本。
-- **推送状态**：待回填。
+- **推送状态**：本地提交成功（commit `17caaea`，1 文件 / +31 行含 12-26 待学习区与日志）。`git push` 前三次失败（`Connection was reset` / `Empty reply from server` / `Failed to connect to github.com:443 after ~21s`，系本机→GitHub 网络波动），第四次凭据 `GIT_TERMINAL_PROMPT=0` + `GIT_HTTP_VERSION=1.1` + `GIT_HTTP_CONNECT_TIMEOUT=25` + 低速超时 + postBuffer 成功：`73edac7..17caaea main -> main`，工作区 `## main...origin/main` 无分歧，远端已完全同步。所有安装该 skill 的用户次日可读到本轮 4 条新增。本条为推送状态回填。
